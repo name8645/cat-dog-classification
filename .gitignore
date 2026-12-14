@@ -1,0 +1,14 @@
+# 数据集压缩包（与 cat_dog_data/ 内容重复，不入库）
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
